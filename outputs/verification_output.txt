@@ -1,0 +1,9 @@
+=== Lean 4.35.0 (-DwarningAsError=true) on PC3954.lean ===
+'Momentum.gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Momentum.cutoff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Momentum.crossed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Momentum.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Momentum.no_maxwell_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python offline verifier (python3 -I -B verify_pc3954.py) ===
+PASS  exact packet, photon, ADM, spectral and crossed-constraint checks
